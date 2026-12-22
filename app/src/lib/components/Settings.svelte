@@ -37,16 +37,18 @@
 <h2>Apply Presets</h2>
 <div class="preset-container">
     {#each Object.entries(presets) as [key, preset]}
-        <button onclick={() => applyPreset(key)} class="preset-button"
-            >{preset.name}</button>
+        <button onclick={() => applyPreset(key)} class="preset-button">
+            {preset.name}
+        </button>
     {/each}
 </div>
 
 <!-- Random Fill Probability -->
 <div class="random-probability-controls">
     <div class="slider-control">
-        <label class="slider-label" for="random-probability"
-            >Random Fill Probability</label>
+        <label class="slider-label" for="random-probability">
+            Random Fill Probability
+        </label>
         <div class="slider-container">
             <input
                 type="range"
@@ -55,8 +57,9 @@
                 max="1"
                 step="0.05"
                 bind:value={reactiveState.randomFillProbability} />
-            <span class="slider-value"
-                >{reactiveState.randomFillProbability}</span>
+            <span class="slider-value">
+                {reactiveState.randomFillProbability}
+            </span>
         </div>
     </div>
 </div>
